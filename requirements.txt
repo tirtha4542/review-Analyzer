@@ -1,0 +1,6 @@
+    fastapi[standard]
+    langchain_mistralai
+    pydantic
+    python-dotenv
+    requires
+    streamlit

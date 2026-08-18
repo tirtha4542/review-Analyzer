@@ -1,0 +1,47 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# SQLite database
+*.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python compiled files
+*.pyc
+*.pyo
+
+# Distribution/packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# uv.lock
+uv.lock
+
+# Python version file
+.python-version
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
